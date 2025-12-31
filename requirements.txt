@@ -1,0 +1,13 @@
+# Core dependencies for video processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# OCR dependencies (optional, for automated code extraction)
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Note: Tesseract OCR must be installed separately
+# macOS: brew install tesseract
+# Linux: sudo apt-get install tesseract-ocr
+# Windows: Download from https://github.com/UB-Mannheim/tesseract/wiki
+
